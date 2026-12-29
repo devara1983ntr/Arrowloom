@@ -1,0 +1,7 @@
+daily 2027-2029: worst tries needed 3, dates failing all 20: 0
+5x6: median free share, placement only 0.50, with orientation pass 0.25
+8x11: median free share, placement only 0.54, with orientation pass 0.26
+10x14: median free share, placement only 0.51, with orientation pass 0.29
+14x20: median free share, placement only 0.51, with orientation pass 0.30
+18x26: median free share, placement only 0.48, with orientation pass 0.31
+30x40: median free share, placement only 0.44, with orientation pass 0.29

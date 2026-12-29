@@ -1,0 +1,29 @@
+NOT CHECKED  https://fonts.google.com/noto/specimen/Noto+Sans+Devanagari
+NOT CHECKED  https://fonts.google.com/specimen/Inter
+NOT CHECKED  https://github.com/Outfitio/Outfit-Fonts
+PAGE READ (stored copy)  https://docs.godotengine.org/en/stable/tutorials/export/android_gradle_build.html
+PAGE READ (stored copy)  https://godotengine.org/download/android/
+PAGE READ (stored copy)  https://play.google.com/store/apps/details?gl=US&hl=en_NZ&id=com.jctswbglsm.SwipeAway
+PAGE READ (stored copy)  https://play.google.com/store/apps/details?id=com.arrow.arrows
+PAGE READ (stored copy)  https://play.google.com/store/apps/details?id=com.arrowpuzzles
+PAGE READ (stored copy)  https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game
+PAGE READ (stored copy)  https://play.google.com/store/apps/details?id=com.escapies.app
+PAGE READ (stored copy)  https://play.google.com/store/apps/details?id=com.kiragames.unblockmefree&hl=en_US
+PAGE READ (stored copy)  https://play.google.com/store/apps/eventdetails/4828889703571214799
+SEARCH EXCERPT ONLY  https://developer.android.com/develop/adaptive-apps/guides/app-orientation-aspect-ratio-resizability
+SEARCH EXCERPT ONLY  https://developer.android.com/google/play/vitals
+SEARCH EXCERPT ONLY  https://developer.android.com/guide/playcore/in-app-review
+SEARCH EXCERPT ONLY  https://developer.android.com/guide/playcore/in-app-review/test
+SEARCH EXCERPT ONLY  https://developer.android.com/guide/practices/page-sizes
+SEARCH EXCERPT ONLY  https://docs.godotengine.org/en/4.8/about/system_requirements.html
+SEARCH EXCERPT ONLY  https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html
+SEARCH EXCERPT ONLY  https://godotengine.org/download/archive/4.8-stable/
+SEARCH EXCERPT ONLY  https://kenney.nl/assets/interface-sounds
+SEARCH EXCERPT ONLY  https://lucide.dev/license
+SEARCH EXCERPT ONLY  https://play.google.com/store/apps/eventdetails/4830850033129463197
+SEARCH EXCERPT ONLY  https://support.google.com/googleplay/android-developer/answer/10787469?hl=en
+SEARCH EXCERPT ONLY  https://support.google.com/googleplay/android-developer/answer/113469
+SEARCH EXCERPT ONLY  https://support.google.com/googleplay/android-developer/answer/11926878
+SEARCH EXCERPT ONLY  https://support.google.com/googleplay/android-developer/answer/14151465
+SEARCH EXCERPT ONLY  https://support.google.com/googleplay/android-developer/answer/6112435
+SEARCH EXCERPT ONLY  https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2026/

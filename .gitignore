@@ -1,0 +1,32 @@
+# Godot 4 generated files
+.godot/
+.nomedia
+
+# Export artifacts
+export/
+*.apk
+*.aab
+*.idsig
+
+# Signing credentials and secrets (never commit — C-08 / security policy)
+*.keystore
+*.jks
+export_credentials.cfg
+*token*
+.env
+.env.*
+
+# Teamwork / agent metadata (never ship in production)
+.agents/
+
+# Python / temp / backup files
+__pycache__/
+*.tmp
+*.bak
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

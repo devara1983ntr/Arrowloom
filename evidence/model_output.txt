@@ -1,0 +1,25 @@
+PASS xorshift vector
+PASS daily seed 2027-01-01
+PASS daily seed 2027-01-02
+PASS daily seed 2027-12-31
+PASS golden tiny: 4 arrows, free 1, chain 4
+  info tiny: comparing with the FIRST state instead gives same output: True
+PASS golden mid: 15 arrows, free 5, chain 9
+  info mid: comparing with the FIRST state instead gives same output: False
+PASS golden daily: 23 arrows, free 7, chain 9
+  info daily: comparing with the FIRST state instead gives same output: False
+PASS golden capacity: 200 arrows, free 62, chain 36
+  info capacity: comparing with the FIRST state instead gives same output: False
+PASS 10000 seeds solvable
+PASS 500 masked seeds solvable and inside mask (arrows 18..31)
+PASS full mask equals no mask, 20 seeds
+PASS shape key equal under 8 symmetries, 100 levels
+INFO 30x40 lmax 3, 20 seeds: min 184 median 199.5 max 200; seeds reaching 200: 10/20
+INFO daily 2027-2029: 1096 dates, fewest arrows on first seed 13, dates under 18: 64
+INFO tier beginner 5x6: score min 21.4 median 32.0 max 37.5; in proposed band 0/100; pass tier bounds + fill 99/100
+INFO tier easy 8x11: score min 28.8 median 36.5 max 43.3; in proposed band 6/100; pass tier bounds + fill 91/100
+INFO tier normal 10x14: score min 28.9 median 38.9 max 52.1; in proposed band 92/100; pass tier bounds + fill 96/100
+INFO tier hard 14x20: score min 35.3 median 44.6 max 56.1; in proposed band 47/100; pass tier bounds + fill 91/100
+INFO tier expert 18x26: score min 43.8 median 52.2 max 62.5; in proposed band 12/100; pass tier bounds + fill 77/100
+INFO tier master 30x40: score min 56.7 median 67.8 max 79.9; in proposed band 35/100; pass tier bounds + fill 51/100
+FAILED CHECKS: 0

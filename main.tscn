@@ -1,0 +1,70 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0666667, 0.0862745, 0.117647, 1)
+
+[node name="SafeAreaMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="Content" type="VBoxContainer" parent="SafeAreaMargin"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="SafeAreaMargin/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.941176, 0.956863, 0.976471, 1)
+theme_override_font_sizes/font_size = 28
+text = "Arrowloom"
+horizontal_alignment = 1
+
+[node name="CreditLabel" type="Label" parent="SafeAreaMargin/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.713725, 0.768627, 0.847059, 1)
+theme_override_font_sizes/font_size = 16
+text = "Jaya Prakash Sahu"
+horizontal_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="SafeAreaMargin/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.847059, 0.882353, 0.933333, 1)
+theme_override_font_sizes/font_size = 15
+text = "Godot 4.8 stable — Core Engine Build (Phases 0–4)"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="DeferredNoteLabel" type="Label" parent="SafeAreaMargin/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.627451, 0.686275, 0.768627, 1)
+theme_override_font_sizes/font_size = 14
+text = "Player-facing UI is deferred to Phases 5–11 (not yet implemented)."
+horizontal_alignment = 1
+autowrap_mode = 3
